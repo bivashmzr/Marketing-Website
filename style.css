@@ -1,0 +1,125 @@
+*{
+    font-family: "Inter", sans-serif;
+}
+.mygradient:hover{
+    color:black;
+}
+
+.mygradient{
+    border:none;
+    color:white;
+
+    background:linear-gradient(to right, #0acefe, #2699fb);
+}
+.bannerContent h1 {
+  font-size: 50px;
+  font-weight: 700;
+}
+.bannerContent span{
+  background:linear-gradient(to right, #0acefe, #2699fb);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color:transparent;
+}
+.bannerContent p{
+  font-size:22px;
+}
+.bannerContent ul{
+  list-style: none;
+}
+.bannerContent ul li{
+  font-size: 22px;
+}
+.bannerContent ul li i{
+  color:#0acefe
+}
+
+.bannerContentBtn button{
+  width:50%;
+  
+}
+.bannerForm{
+  padding:40px;
+  border-radius: 10px;
+}
+.counterSection h2{
+  font-size: 30px;
+  font-weight:700;
+  color:#2699fb
+
+}
+.heighlights-section{
+  background-color: #f7faff;
+}
+.heighlights-section h2{
+  font-weight: 700;
+  font-size: 36px;
+  color:black;
+
+}
+.newImg{
+  width:100px;
+  
+}
+
+h4{
+  font-weight: 700;
+  font-size: 19px;
+}
+/* .larg{
+  aspect-ratio: 16 / 9;
+  background-size: cover;
+  width:1400px;
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (min-width:200px) and (max-width:575px) {
+  .bannerContent h1 {
+  
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 35px;
+  }
+  .bannerForm{
+  padding:20px;
+}
+  .hola{
+    position:fixed;
+    bottom: 0px;
+    display:flex;
+    justify-content: center;
+    width:100%;
+    left:0;
+    right:0;
+  }
+  .bannerContent p, .bannerContent ul li{
+    font-size: 13px;
+  }
+  .bannerContentBtn button{
+    font-size:15px;
+    width:100%
+  }
+  .bannerContentBtn {
+    flex-direction: column;
+  }
+  .heighlights-section h2{
+    font-size: 28px;
+  }
+
+  
+}
+
